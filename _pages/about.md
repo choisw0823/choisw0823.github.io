@@ -25,6 +25,7 @@ I am <strong><u>open to research collaborations and internship opportunities</u>
 
 <div class="news-list">
   <ul>
+    <li><span class="news-date">Dec. 2026</span><span>Our paper <strong>VideoGPS: Navigating an Agent-Readable Video Map for Long-Video QA</strong> has been accepted to AAAI 2027!</span></li>
     <li><span class="news-date">Jul. 2026</span><span>Our paper <strong>VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement</strong> has been accepted to ECCV 2026!</span></li>
     <li><span class="news-date">Feb. 2026</span><span>I received my B.S. in the School of Computing at KAIST.</span></li>
     <li><span class="news-date">Feb. 2026</span><span>Our paper <strong>MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models</strong> has been accepted to CVPR 2026!</span></li>
