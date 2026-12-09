@@ -12,6 +12,7 @@ resource_buttons: true
 projecturl: 'https://mlvlab.github.io/VideoSearch-R1/'
 codeurl: 'https://github.com/mlvlab/VideoSearch-R1'
 paperurl: 'https://arxiv.org/pdf/2607.00446'
+videourl: 'https://www.youtube.com/watch?v=Elj-dkYi1uo'
 citation: 'Seohyun Lee*, Seoung Choi*, Dohwan Ko*, Jongha Kim, and Hyunwoo J. Kim. (2026). &quot;VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement.&quot; <i>ECCV</i>.'
 ---
 
