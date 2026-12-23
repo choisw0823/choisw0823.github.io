@@ -11,13 +11,13 @@ redirect_from:
 
 I am an M.S. student in the School of Computing at the Korea Advanced Institute of Science & Technology (KAIST), advised by Prof. <a class="profile-link" href="https://scholar.google.com/citations?user=LfBoJt8AAAAJ&hl=en">Hyunwoo J. Kim</a> in the <a class="profile-link" href="https://mlv.kaist.ac.kr/">MLV Lab</a>.
 
-My research interests lie in building <strong class="research-accent">AI agents</strong> that can automate complex, multi-step tasks, and in advancing <strong class="research-accent">multimodal AI systems</strong> that better understand, reason over, and interact with visual information, particularly videos.
+My research goal is to build <strong class="research-accent">embodied intelligence</strong> that perceives, reasons about, and acts in the physical world. I am broadly interested in <strong class="research-accent">multimodal AI</strong>, with video as a central medium for understanding how the world unfolds over space and time.
 
-Recently, I have been particularly interested in the following research directions:
+My current research interests include:
 
-- <strong class="research-accent">Agent systems for video understanding and reasoning</strong>, particularly for long-form and egocentric videos, as well as methods for efficient video inference on edge devices.
-- <strong class="research-accent">Prompt and agent optimization methods</strong>, with an emphasis on improving their computational and data efficiency.
-- <strong class="research-accent">Post-training methods for Vision-Language Models (VLMs)</strong> to improve multimodal understanding and reasoning.
+- <strong class="research-accent">Embodied AI and Agents</strong>: agents that learn from egocentric experience to reason, plan, and assist people in everyday environments.
+- <strong class="research-accent">Spatial Intelligence</strong>: models that understand the 3D structure and dynamics of the world from visual observations.
+- <strong class="research-accent">Video Foundation Models</strong>: architectures and post-training methods for efficient, capable video understanding and reasoning.
 
 I am <strong><u>open to research collaborations and internship opportunities</u></strong>. Please feel free to reach out via <a class="profile-link" href="mailto:choisw0823@kaist.ac.kr">email</a>.
 
