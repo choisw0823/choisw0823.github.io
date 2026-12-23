@@ -11,13 +11,13 @@ redirect_from:
 
 I am an M.S. student in the School of Computing at the Korea Advanced Institute of Science & Technology (KAIST), advised by Prof. <a class="profile-link" href="https://scholar.google.com/citations?user=LfBoJt8AAAAJ&hl=en">Hyunwoo J. Kim</a> in the <a class="profile-link" href="https://mlv.kaist.ac.kr/">MLV Lab</a>.
 
-My research interests lie in building <strong class="research-accent">embodied AI agents</strong> that perceive, reason about, and act in the physical world, with a particular focus on <strong class="research-accent">video understanding</strong> from a first-person perspective.
+My research goal is to build <strong class="research-accent">embodied intelligence</strong> that perceives, reasons about, and acts in the physical world. I am broadly interested in <strong class="research-accent">multimodal AI</strong>, with video as a central medium for understanding how the world unfolds over space and time.
 
-Recently, I have been particularly interested in the following research directions:
+My current research interests include:
 
-- <strong class="research-accent">Embodied agents grounded in egocentric video</strong>, which perceive the world through first-person video streams and reason over long-horizon experience to plan, act, and assist in real-world tasks.
-- <strong class="research-accent">Spatial understanding from video</strong>, enabling models to recover and reason about 3D layouts, object relations, and navigable space from (egocentric) video.
-- <strong class="research-accent">Post-training and model architectures for video models</strong>, including reinforcement-learning-based post-training and efficient architectures that improve the reasoning and scalability of video-language models.
+- <strong class="research-accent">Embodied AI and Agents</strong>: agents that learn from egocentric experience to reason, plan, and assist people in everyday environments.
+- <strong class="research-accent">Spatial Intelligence</strong>: models that understand the 3D structure and dynamics of the world from visual observations.
+- <strong class="research-accent">Video Foundation Models</strong>: architectures and post-training methods for efficient, capable video understanding and reasoning.
 
 I am <strong><u>open to research collaborations and internship opportunities</u></strong>. Please feel free to reach out via <a class="profile-link" href="mailto:choisw0823@kaist.ac.kr">email</a>.
 
