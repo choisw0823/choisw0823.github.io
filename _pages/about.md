@@ -11,13 +11,13 @@ redirect_from:
 
 I am an M.S. student in the School of Computing at the Korea Advanced Institute of Science & Technology (KAIST), advised by Prof. <a class="profile-link" href="https://scholar.google.com/citations?user=LfBoJt8AAAAJ&hl=en">Hyunwoo J. Kim</a> in the <a class="profile-link" href="https://mlv.kaist.ac.kr/">MLV Lab</a>.
 
-My research interests lie in building <strong class="research-accent">AI agents</strong> that can automate complex, multi-step tasks, and in advancing <strong class="research-accent">multimodal AI systems</strong> that better understand, reason over, and interact with visual information, particularly videos.
+My research interests lie in building <strong class="research-accent">embodied AI agents</strong> that perceive, reason about, and act in the physical world, with a particular focus on <strong class="research-accent">video understanding</strong> from a first-person perspective.
 
 Recently, I have been particularly interested in the following research directions:
 
-- <strong class="research-accent">Agent systems for video understanding and reasoning</strong>, particularly for long-form and egocentric videos, as well as methods for efficient video inference on edge devices.
-- <strong class="research-accent">Prompt and agent optimization methods</strong>, with an emphasis on improving their computational and data efficiency.
-- <strong class="research-accent">Post-training methods for Vision-Language Models (VLMs)</strong> to improve multimodal understanding and reasoning.
+- <strong class="research-accent">Embodied agents grounded in egocentric video</strong>, which perceive the world through first-person video streams and reason over long-horizon experience to plan, act, and assist in real-world tasks.
+- <strong class="research-accent">Spatial understanding from video</strong>, enabling models to recover and reason about 3D layouts, object relations, and navigable space from (egocentric) video.
+- <strong class="research-accent">Post-training and model architectures for video models</strong>, including reinforcement-learning-based post-training and efficient architectures that improve the reasoning and scalability of video-language models.
 
 I am <strong><u>open to research collaborations and internship opportunities</u></strong>. Please feel free to reach out via <a class="profile-link" href="mailto:choisw0823@kaist.ac.kr">email</a>.
 
